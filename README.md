@@ -1,5 +1,5 @@
 # 💫 About Me:
-Estudiante de término de la Licenciatura en Informática, con especial interés en la gestión y administración de bases de datos, análisis de datos e inteligencia artificial. Me apasiona explorar nuevas tecnologías, comprender cómo funcionan y descubrir sus aplicaciones para resolver problemas y optimizar procesos. Actualmente me encuentro fortaleciendo mis conocimientos y habilidades técnicas mediante el aprendizaje continuo y el desarrollo de proyectos prácticos, con el objetivo de transformar datos en información útil y desarrollar soluciones tecnológicas que aporten valor.<br>
+I am a final-year Computer Science student with a strong interest in database management, data analysis, and artificial intelligence. I am passionate about exploring emerging technologies, understanding how they work, and discovering innovative ways to solve problems and optimize processes. I am continuously developing my technical skills through self-learning and hands-on projects, with the goal of transforming data into valuable insights and creating technology-driven solutions.<br>
 
 
 # 💻 Tech Stack:
