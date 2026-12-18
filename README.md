@@ -1,18 +1,78 @@
-# 💫 About Me:
-I am a final-year Computer Science student with a strong interest in database management, data analysis, and artificial intelligence. I am passionate about exploring emerging technologies, understanding how they work, and discovering innovative ways to solve problems and optimize processes. I am continuously developing my technical skills through self-learning and hands-on projects, with the goal of transforming data into valuable insights and creating technology-driven solutions.<br>
 
+<div align="center">
 
-# 💻 Tech Stack:
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=y20220064&theme=rose&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=y20220064&theme=rose&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=y20220064&theme=rose&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding animation">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
+# Hi, I'm Yndira López 👋
+
+### Computer Science Student
+**Database Management | Data Analytics | Artificial Intelligence**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8B5CF6&height=2&section=header" width="100%">
+
+</div>
+
+## 👩‍💻 About Me
+
+I am a final-year Computer Science student passionate about **database management, data analysis, and artificial intelligence**.
+
+I enjoy exploring how data can be organized, analyzed, and transformed into meaningful insights. I am continuously developing my technical skills through academic projects, self-learning, and hands-on experience.
+
+- 🗄️ Interested in Database Management
+- 📊 Exploring Data Analytics
+- 🤖 Passionate about Artificial Intelligence
+- 🌱 Currently improving my SQL and Python skills
+- 🎯 Building projects to strengthen my technical portfolio
 
 ---
-[![](https://komarev.com/ghpvc/?username=y20220064&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,sqlite,mysql,oracle,git,github,vscode" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=y20220064&show_icons=true&theme=tokyonight&hide_border=true&title_color=A78BFA&icon_color=A78BFA" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=y20220064&layout=compact&theme=tokyonight&hide_border=true&title_color=A78BFA" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation">
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/y20220064">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer">
+
+**"Turning data into knowledge, one project at a time."**
+
+</div>
+
