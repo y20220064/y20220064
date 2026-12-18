@@ -1,8 +1,10 @@
 
 <div align="center">
-  <img src="./assets/woman-coding.png"
-       width="350"
-       alt="Yndira - Data Analytics and Programming">
+  <img
+    src="URL_DE_TU_IMAGEN"
+    width="350"
+    alt="Woman working on programming and data analytics"
+  />
 </div>
 
 # Hi, I'm Yndira López 👋
