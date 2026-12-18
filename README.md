@@ -1,9 +1,10 @@
 
+
 <div align="center">
   <img
-    src="URL_DE_TU_IMAGEN"
-    width="350"
-    alt="Woman working on programming and data analytics"
+    src="./assets/yndira-woman-coding.gif"
+    width="480"
+    alt="Woman coding - Data Analytics and AI"
   />
 </div>
 
