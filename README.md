@@ -1,11 +1,5 @@
+<img width="320" height="211" alt="yndira-woman-coding-fixed" src="https://github.com/user-attachments/assets/b8c887ac-a847-4918-84bf-4ff4c21d3308" />
 
-
-<div align="center">
-  <img
-    src="./assets/yndira-woman-coding.gif"
-    width="480"
-    alt="Woman coding - Data Analytics and AI"
-  />
 </div>
 
 # Hi, I'm Yndira López 👋
@@ -30,12 +24,27 @@ I enjoy exploring how data can be organized, analyzed, and transformed into mean
 - 🎯 Building projects to strengthen my technical portfolio
 
 ---
-
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,sqlite,mysql,oracle,git,github,vscode" />
+### 💻 Programming & Databases
+
+<img src="https://skillicons.dev/icons?i=python,sqlite" />
+
+<br><br>
+
+### 📊 Data Analysis & Business Intelligence
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+
+<br>
+
+### 🌐 Platforms & Tools
+
+<img src="https://skillicons.dev/icons?i=netlify,github,vscode" />
 
 </div>
 
@@ -60,28 +69,6 @@ I enjoy exploring how data can be organized, analyzed, and transformed into mean
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation">
 
 </div>
-## 🛠️ Tech Stack & Tools
 
-<div align="center">
-
-### 💻 Programming & Databases
-
-<img src="https://skillicons.dev/icons?i=python,sqlite" />
-
-<br><br>
-
-### 📊 Data Analysis & Business Intelligence
-
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-
-<br>
-
-### 🌐 Platforms & Tools
-
-<img src="https://skillicons.dev/icons?i=netlify,github,vscode" />
-
-</div>
 
 
