@@ -1,7 +1,9 @@
 
 <div align="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding animation">
+  <img src="./assets/woman-coding.png"
+       width="350"
+       alt="Yndira - Data Analytics and Programming">
+</div>
 
 # Hi, I'm Yndira López 👋
 
