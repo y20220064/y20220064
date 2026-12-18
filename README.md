@@ -11,7 +11,7 @@
 
 </div>
 
-##About Me
+## About Me
 
 I am a final-year Computer Science student passionate about **database management, data analysis, and artificial intelligence**.
 
