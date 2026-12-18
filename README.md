@@ -55,24 +55,28 @@ I enjoy exploring how data can be organized, analyzed, and transformed into mean
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation">
 
 </div>
-
----
-
-## 🌐 Connect With Me
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-<a href="https://github.com/y20220064">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+### 💻 Programming & Databases
+
+<img src="https://skillicons.dev/icons?i=python,sqlite" />
+
+<br><br>
+
+### 📊 Data Analysis & Business Intelligence
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+
+<br>
+
+### 🌐 Platforms & Tools
+
+<img src="https://skillicons.dev/icons?i=netlify,github,vscode" />
 
 </div>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer">
-
-**"Turning data into knowledge, one project at a time."**
-
-</div>
 
